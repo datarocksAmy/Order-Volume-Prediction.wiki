@@ -46,13 +46,11 @@ If we have more details relevant to order volumes ( customer demographic, occupa
 
 <br> 
 
-## Output 
-Forecast granularity would be on the hourly level per day.
+### Output 
+Forecast granularity would be on the hourly level per day. <br>
 Below is a raw sample output for forecast out 2 days : <br>
 [[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/Q5%20forecast%20output.png|width=200px]]
 
 Overall forecast graph : <br>
-![](https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/forecast%20volume%202%20days%20out.png)
+[[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/forecast%20volume%202%20days%20out.png|width=800px]]
 
-
-### Summary
