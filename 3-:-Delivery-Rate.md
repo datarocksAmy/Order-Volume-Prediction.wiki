@@ -7,7 +7,7 @@ Provide 2 values - lower_bound + upper_bound up to 1 decimal point.
 
 ## Thoughts 🧐
 
-[[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/Q3.png|width=500px]]
+[[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/Q3.png|width=600px]]
 
 <br>
 
