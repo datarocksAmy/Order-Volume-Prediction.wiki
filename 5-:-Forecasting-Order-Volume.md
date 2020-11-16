@@ -1,7 +1,6 @@
 ## 🧠 Question
 Write a function in Python that takes in a dataset (.csv file; see data/hourly_volume.csv for sample data) and a number of days forward, and generates predictions for hourly order volume. Feel free to use any existing libraries/packages. <br>
 
-At alpha = 0.05 significance level, what is the test statistics, and is the increase in defective rate of new method statistically significant? <br>
 
 🥫 _Note:_ <br>
 1) Forecasts should be produced starting at the end of the supplied dataset. <br>
