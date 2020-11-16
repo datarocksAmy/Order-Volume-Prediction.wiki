@@ -10,4 +10,4 @@ Provide test statistics to 3 decimal points + boolean value ( 1 : Significant | 
 
 ## Thoughts 🧐
 
-[[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/Q4.png|width=500px]]
+[[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/Q4.png|width=600px]]
