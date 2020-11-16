@@ -18,6 +18,7 @@ I have applied this package to forecast the order volume since it's related to t
 `hourly_volume.csv` - data provided only has a time range of **50 days** within the same year. Thus, we excluded potential observation of yearly seasonality due to limited data points. <br> 
 No special US holidays are included within the timeframe as well. <br>
 Default Prophet `seasonality_mode` - seasonality effect - is `additive`. This type of mode fits better with data that shows a liner trend in the long run. Since we're dealing with "sales orders / volumes", `multiplicative` would be more suitable in this scenario. See next section "Param" for more detail explanation.
+
 <br>
 
 
@@ -26,11 +27,21 @@ Default Prophet `seasonality_mode` - seasonality effect - is `additive`. This ty
   # Initiate Prophet w/ multiplicative mode
   prophet_model = Prophet(seasonality_mode='multiplicative')
   ```
-  With multiplicative comes compounding effect with percentage growth. This sort of data tends to show an exponential trend. For businesses, specifically in sales, everyone would definitely want to have that "exponential growth" - more money!
+  With multiplicative comes compounding effect with percentage growth. This sort of data tends to show an exponential trend. <br>
+For businesses, specifically in sales, everyone would definitely want to have that "exponential growth" - making more money 💰!
 
 <br>
 
 ### Evaluate
+Based on the `trend` ( see below graph - first row ), we can validate that the sales volume within this 50 days in 2016 is definitely booming! <br>
+[[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/prophet%20components.png|width=800px]]
+On `weekly` level, Wednesday is our best day to make the most sales! Not so much on Fridays and weekends. <br>
+On `daily` landscape, customers seem to start putting in orders around 8:30 a.m. and peak around lunch time ( first peak : 12 p.m. ) and dinner time ( second peak : 6 p.m. ).
+Based on these info, we can develop sales strategy ( e.g. promotions ... ) around specific time frame. If we have more details relevant to order volumes ( customer demographic, occupations, industry ...), we can further breakdown, analyze and generate client profiles.
+
+<br> 
+
+## Output 
 
 [[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/Q5%20forecast%20output.png|width=200px]]
 
