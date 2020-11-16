@@ -34,16 +34,25 @@ For businesses, specifically in sales, everyone would definitely want to have th
 
 ### Evaluate
 Based on the `trend` ( see below graph - first row ), we can validate that the sales volume within this 50 days in 2016 is definitely booming! <br>
+
 [[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/prophet%20components.png|width=800px]]
+
+<br> 
+
 On `weekly` level, Wednesday is our best day to make the most sales! Not so much on Fridays and weekends. <br>
-On `daily` landscape, customers seem to start putting in orders around 8:30 a.m. and peak around lunch time ( first peak : 12 p.m. ) and dinner time ( second peak : 6 p.m. ).
-Based on these info, we can develop sales strategy ( e.g. promotions ... ) around specific time frame. If we have more details relevant to order volumes ( customer demographic, occupations, industry ...), we can further breakdown, analyze and generate client profiles.
+On `daily` landscape, customers seem to start putting in orders around 8:30 a.m. and peak around **lunch time ( first peak : 12 p.m. )** and **dinner time ( second peak : 6 p.m. )**.
+Based on these info, we can develop sales strategy ( e.g. promotions ... ) around specific time frame. <br>
+If we have more details relevant to order volumes ( customer demographic, occupations, industry ...), we can further breakdown, analyze and generate client profiles.
 
 <br> 
 
 ## Output 
-
+Forecast granularity would be on the hourly level per day.
+Below is a raw sample output for forecast out 2 days : <br>
 [[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/Q5%20forecast%20output.png|width=200px]]
+
+Overall forecast graph : <br>
+![](https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/forecast%20volume%202%20days%20out.png)
 
 
 ### Summary
