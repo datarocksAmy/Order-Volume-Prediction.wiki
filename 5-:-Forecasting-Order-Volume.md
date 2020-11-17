@@ -25,7 +25,7 @@ Default Prophet `seasonality_mode` - seasonality effect - is `additive`. This ty
 ### Param
   ```python
   # Initiate Prophet w/ multiplicative mode
-  prophet_model = Prophet(seasonality_mode='multiplicative', daily_seasonality=True))
+  prophet_model = Prophet(seasonality_mode='multiplicative')
   ```
   With multiplicative comes compounding effect with percentage growth. This sort of data tends to show an exponential trend. <br>
 For businesses, specifically in sales, everyone would definitely want to have that "exponential growth" - making more money 💰!
