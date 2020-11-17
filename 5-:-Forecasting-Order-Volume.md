@@ -25,7 +25,7 @@ Default Prophet `seasonality_mode` - seasonality effect - is `additive`. This ty
 ### Param
   ```python
   # Initiate Prophet w/ multiplicative mode
-  prophet_model = Prophet(seasonality_mode='multiplicative')
+  prophet_model = Prophet(seasonality_mode='multiplicative', daily_seasonality=True))
   ```
   With multiplicative comes compounding effect with percentage growth. This sort of data tends to show an exponential trend. <br>
 For businesses, specifically in sales, everyone would definitely want to have that "exponential growth" - making more money 💰!
@@ -33,6 +33,11 @@ For businesses, specifically in sales, everyone would definitely want to have th
 <br>
 
 ### Evaluate
+Overall forecast graph : <br>
+[[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/forecast%20volume%202%20days%20out.png|width=800px]]
+
+There are a couple of data that come with negative order volume ( points below 0 line in the above graph ) -  a wild guess is customer return orders or recall of product... etc. This explains the graph below with negative percentages and negative predicted order volumes in the output later on.  <br>
+
 Based on the `trend` ( see below graph - first row ), we can validate that the sales volume within this 50 days in 2016 is definitely booming! <br>
 
 [[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/prophet%20components.png|width=800px]]
@@ -51,6 +56,4 @@ Forecast granularity would be on the hourly level per day. <br>
 Below is a raw sample output for forecast out 2 days : <br>
 [[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/Q5%20forecast%20output.png|width=200px]]
 
-Overall forecast graph : <br>
-[[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/forecast%20volume%202%20days%20out.png|width=800px]]
 
