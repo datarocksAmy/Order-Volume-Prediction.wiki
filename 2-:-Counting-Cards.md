@@ -9,3 +9,5 @@ What is the probability that taking this bet will be in your favor?
 <br>
 
 ## Thoughts 🧐
+
+https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/Q2.png
