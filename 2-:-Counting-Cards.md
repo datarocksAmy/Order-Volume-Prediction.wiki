@@ -11,6 +11,6 @@ What is the probability that taking this bet will be in your favor?
 ## Thoughts 🧐
 
 In order to win the best, we'll be needing a "face card" on the 6th draw. <br>
-To max the probability of getting a "face card" in the last draw, it would be under the scenario that we get the first 5 with non-face cards and distribute all 12 face cards into the last hand. <br>
+To maximize the probability of getting a "face card" in the last draw, it would be under the scenario that we get the first 5 with non-face cards and distribute all 12 face cards into the last hand. <br>
 The probability of getting 5-card hand with all as non-face cards : <br>
 [[https://github.com/datarocksAmy/Order-Volume-Prediction/blob/main/graphs/Q2.png|width=400px]]
